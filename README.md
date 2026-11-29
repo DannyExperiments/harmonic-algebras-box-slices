@@ -2,6 +2,7 @@
 
 <!-- verification-workflow-badges -->
 [![Repository verification](https://github.com/DannyExperiments/harmonic-algebras-box-slices/actions/workflows/verify.yml/badge.svg)](https://github.com/DannyExperiments/harmonic-algebras-box-slices/actions/workflows/verify.yml) [![Finite diagnostic](https://github.com/DannyExperiments/harmonic-algebras-box-slices/actions/workflows/diagnostics.yml/badge.svg)](https://github.com/DannyExperiments/harmonic-algebras-box-slices/actions/workflows/diagnostics.yml) [![Partial Lean check](https://github.com/DannyExperiments/harmonic-algebras-box-slices/actions/workflows/lean.yml/badge.svg)](https://github.com/DannyExperiments/harmonic-algebras-box-slices/actions/workflows/lean.yml) [![PDF build](https://github.com/DannyExperiments/harmonic-algebras-box-slices/actions/workflows/pdf.yml/badge.svg)](https://github.com/DannyExperiments/harmonic-algebras-box-slices/actions/workflows/pdf.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24649938.svg)](https://doi.org/10.5281/zenodo.24649938)
 <!-- /verification-workflow-badges -->
 
 The harmonic algebra of every integral box slice over the rationals is generated in grade one, using binomial polarization and diagonal specialization. [Original question](https://arxiv.org/pdf/2608.27438v1#page=19)
@@ -14,7 +15,7 @@ The harmonic algebra of every integral box slice over the rationals is generated
 - [Mathematics audit](audits/MATHEMATICS.md) · [Related-work audit](audits/PRIORITY.md)
 - [Reproducibility](REPRODUCIBILITY.md) · [Claims and evidence](CLAIMS_EVIDENCE_MATRIX.md) · [Citation](CITATION.cff)
 
-This private release candidate records catalog Q3575.
+Catalog entry Q3575.
 
 <!-- rotating-coordinate-model -->
 
