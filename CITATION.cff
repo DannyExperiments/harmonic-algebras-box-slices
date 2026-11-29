@@ -4,3 +4,11 @@ title: "Degree-one generation for harmonic algebras of integral box slices"
 authors:
   - name: "DannyExperiments"
 version: "1.0.0"
+repository-code: "https://github.com/DannyExperiments/harmonic-algebras-box-slices"
+doi: "10.5281/zenodo.24649938"
+preferred-citation:
+  type: article
+  title: "Degree-one generation for harmonic algebras of integral box slices"
+  authors:
+    - name: "DannyExperiments"
+  doi: "10.5281/zenodo.24649938"

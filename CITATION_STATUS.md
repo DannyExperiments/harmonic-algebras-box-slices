@@ -1,3 +1,5 @@
 # Citation status
 
-Use [CITATION.cff](CITATION.cff) with the title and local candidate version. The original question is cited in the manuscript. This local candidate has no assigned repository identifier or version DOI.
+Cite *Degree-one generation for harmonic algebras of integral box slices*, DannyExperiments. Record the Git commit of the copy consulted.
+
+Version 1.0.0 has Zenodo draft DOI `10.5281/zenodo.24649938` reserved. Registration and public resolution are pending publication of the Zenodo record.

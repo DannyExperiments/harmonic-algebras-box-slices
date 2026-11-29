@@ -1,0 +1,66 @@
+{
+  "title": "Three clones of a quadratic monomial",
+  "caption": "At cap one in three clones, the lift of x² is (y₁y₂+y₁y₃+y₂y₃)/3. The points are its exponent vectors. On the diagonal every term specializes to x² and the three coefficients sum to one.",
+  "points": [
+    [
+      "y₁y₂",
+      1,
+      1,
+      0
+    ],
+    [
+      "y₁y₃",
+      1,
+      0,
+      1
+    ],
+    [
+      "y₂y₃",
+      0,
+      1,
+      1
+    ]
+  ],
+  "edges": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "axes": [
+    "power of y₁",
+    "power of y₂",
+    "power of y₃"
+  ],
+  "faces": [
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "note": "Each clone has cap 1. Each term uses two distinct clones with coefficient 1/3.",
+  "problem": "Q3575",
+  "legend": [
+    "Exponent vectors"
+  ],
+  "arrows": false,
+  "edgeGroups": [
+    0,
+    0,
+    0
+  ],
+  "pointGroups": [
+    0,
+    0,
+    0
+  ]
+}
