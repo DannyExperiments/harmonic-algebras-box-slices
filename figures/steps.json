@@ -1,0 +1,7 @@
+{"title":"From box slices to hypersimplices",
+ "tabs":["Clone groups","Specialize","Lift","Generate"],
+ "steps":[
+ ["Group clone coordinates",["Box cap m_i","Use m_i clone variables","Each clone cap is r"],"Summing clone coordinates sends each lattice point of the dilated hypersimplex into the corresponding dilated box slice."],
+ ["Diagonal specialization",["Source polynomial F","Set every y_ij = x_i","Target harmonic S(F)"],"The chain rule turns a target partial derivative into the sum of its clone partial derivatives."],
+ ["Polarize within the caps",["Power x_i^a","Distribute a slots","Normalized clone sum"],"The lift preserves total degree, commutes with the directional derivative, and specializes back to the original power."],
+ ["Transfer grade-one generation",["Source generated in 1","Surjective graded map","Target generated in 1"],"The lift is used separately in each grade. Multiplication is preserved by specialization."]]}

@@ -1,0 +1,2 @@
+250 diagonal identities and 14,999 differentiated coefficients passed
+1,010 direct graded-dimension comparisons on 118 dilated box slices passed

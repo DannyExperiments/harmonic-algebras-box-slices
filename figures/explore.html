@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From box slices to hypersimplices</title>
+<style>
+*{box-sizing:border-box}body{background:#efece5;color:#173b39;margin:0;font:18px system-ui,sans-serif}main{max-width:870px;margin:auto;padding:2rem 1.4rem}h1{font:700 clamp(2.2rem,7vw,4.4rem)/1.01 Georgia,serif;margin:0 0 1.1rem}nav{display:flex;flex-wrap:wrap;gap:.5rem}button{font:inherit;color:inherit;background:#fff;border:1px solid #173b39;padding:.45rem .65rem;border-radius:5px}button[aria-pressed=true]{background:#173b39;color:#fff}button:focus-visible{outline:3px solid #a23b23;outline-offset:3px}article{padding:.8rem 0 1rem;border-block:1px solid #88988b;margin:1rem 0}a{color:#173b39}.diagram{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}.diagram span{display:block;background:#fff;border:1px solid #88988b;border-radius:7px;padding:.6rem .7rem;white-space:pre-line}.diagram b{color:#a23b23}
+</style>
+<main>
+<h1>From box slices to hypersimplices</h1>
+<nav aria-label="Proof steps"><button type="button" aria-pressed="true">Clone groups</button>
+<button type="button" aria-pressed="false">Specialize</button>
+<button type="button" aria-pressed="false">Lift</button>
+<button type="button" aria-pressed="false">Generate</button></nav>
+<article aria-live="polite">
+<h2>Group clone coordinates</h2><div class="diagram"><span>Box cap m_i</span><b aria-hidden='true'>→</b><span>Use m_i clone variables</span><b aria-hidden='true'>→</b><span>Each clone cap is r</span></div><p>Summing clone coordinates sends each lattice point of the dilated hypersimplex into the corresponding dilated box slice.</p>
+</article>
+<p><a href="../proof/PROOF.md">Read the complete proof</a> · <a href="guide.gif">Animated guide</a></p>
+</main>
+<script>
+const diagrams = [["Group clone coordinates", ["Box cap m_i", "Use m_i clone variables", "Each clone cap is r"], "Summing clone coordinates sends each lattice point of the dilated hypersimplex into the corresponding dilated box slice."], ["Diagonal specialization", ["Source polynomial F", "Set every y_ij = x_i", "Target harmonic S(F)"], "The chain rule turns a target partial derivative into the sum of its clone partial derivatives."], ["Polarize within the caps", ["Power x_i^a", "Distribute a slots", "Normalized clone sum"], "The lift preserves total degree, commutes with the directional derivative, and specializes back to the original power."], ["Transfer grade-one generation", ["Source generated in 1", "Surjective graded map", "Target generated in 1"], "The lift is used separately in each grade. Multiplication is preserved by specialization."]];
+const buttons = Array.from(document.querySelectorAll("nav button"));
+const article = document.querySelector("article");
+function render(index) {
+  const [title,nodes,explanation] = diagrams[index];
+  const heading = document.createElement("h2");
+  heading.textContent = title;
+  const box = document.createElement("div");
+  box.className = "diagram";
+  nodes.forEach((node, position) => {
+    if (position > 0) {
+      const arrow = document.createElement("b");
+      arrow.textContent = "→";
+      arrow.setAttribute("aria-hidden", "true");
+      box.append(arrow);
+    }
+    const card = document.createElement("span");
+    card.textContent = node.split("|").join("\n");
+    box.append(card);
+  });
+  const detail = document.createElement("p");
+  detail.textContent = explanation;
+  article.replaceChildren(heading,box,detail);
+  buttons.forEach((button,position) => button.setAttribute("aria-pressed",String(position === index)));
+}
+buttons.forEach((button,index) => button.addEventListener("click",() => render(index)));
+</script>
+</html>

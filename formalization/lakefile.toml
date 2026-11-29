@@ -1,0 +1,5 @@
+name = "harmonic_algebras_box_slices"
+version = "1.0.0"
+defaultTargets = ["Supporting"]
+[[lean_lib]]
+name = "Supporting"

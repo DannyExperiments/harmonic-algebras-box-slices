@@ -1,0 +1,2 @@
+'Polarization.total_residual_capacity' depends on axioms: [propext, Quot.sound]
+'Polarization.derivative_numerator' depends on axioms: [propext, Quot.sound]
